@@ -2,7 +2,7 @@
 
 Data and analysis code accompanying:
 
-> Suyama, M. & Nakawake, Y. (2026). *Validating LLMs as Coders of Cultural Constructs: a Large-Scale Test of Minimally Counterintuitiveness using Pokémon.* PNAS Nexus (in press).
+> Suyama, M. & Nakawake, Y. (2026). *Validating LLMs as Coders of Cultural Constructs: a Large-Scale Test of Minimally Counterintuitiveness using Pokémon.* 
 
 ## Repository structure
 
