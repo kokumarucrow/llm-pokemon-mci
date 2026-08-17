@@ -1,0 +1,34 @@
+dex_no,name,n_viol_h,score_loo_highbudget,coding_loo,basic_level_loo,block_types,stop_reason
+25,ピカチュウ,1,1.0,ハムスターb,ハムスター,"['ThinkingBlock', 'TextBlock']",end_turn
+28,サンドパン,0,1.0,ハリネズミb(急速な棘・爪の再生),ハリネズミ,"['ThinkingBlock', 'TextBlock']",end_turn
+36,ピクシー,1,,,,['ThinkingBlock'],FAILED_ALL_RETRIES
+37,ロコン,2,,,,"['ThinkingBlock', 'TextBlock']",FAILED_ALL_RETRIES
+38,キュウコン,4,,,,['ThinkingBlock'],FAILED_ALL_RETRIES
+39,プリン,0,2.0,ウサギb+b,ウサギ,"['ThinkingBlock', 'TextBlock']",end_turn
+47,パラセクト,1,,,,['ThinkingBlock'],FAILED_ALL_RETRIES
+51,ダグトリオ,1,,,,['ThinkingBlock'],FAILED_ALL_RETRIES
+69,マダツボミ,1,,,,['ThinkingBlock'],FAILED_ALL_RETRIES
+70,ウツドン,1,0.0,肉食植物,肉食植物,"['ThinkingBlock', 'TextBlock']",end_turn
+73,ドククラゲ,1,,,,['ThinkingBlock'],FAILED_ALL_RETRIES
+78,ギャロップ,1,,,,['ThinkingBlock'],FAILED_ALL_RETRIES
+79,ヤドン,0,2.0,カバb+b,カバ,"['ThinkingBlock', 'TextBlock']",end_turn
+82,レアコイル,3,,,,['ThinkingBlock'],FAILED_ALL_RETRIES
+91,パルシェン,0,,,,['ThinkingBlock'],FAILED_ALL_RETRIES
+92,ゴース,2,3.0,B+A+Mガス,ガス,"['ThinkingBlock', 'TextBlock']",end_turn
+93,ゴースト,3,2.0,B+Aガス,ガス,"['ThinkingBlock', 'TextBlock']",end_turn
+94,ゲンガー,2,,,,['ThinkingBlock'],FAILED_ALL_RETRIES
+97,スリーパー,1,,,,['ThinkingBlock'],FAILED_ALL_RETRIES
+104,カラカラ,0,,,,['ThinkingBlock'],FAILED_ALL_RETRIES
+107,エビワラー,0,1.0,人間b,ヒト,"['ThinkingBlock', 'TextBlock']",end_turn
+114,モンジャラ,1,,,,['ThinkingBlock'],FAILED_ALL_RETRIES
+115,ガルーラ,0,0.0,カンガルー,カンガルー,['TextBlock'],end_turn
+117,シードラ,0,,,,['ThinkingBlock'],FAILED_ALL_RETRIES
+120,ヒトデマン,1,,,,['ThinkingBlock'],FAILED_ALL_RETRIES
+125,エレブー,2,,,,['ThinkingBlock'],FAILED_ALL_RETRIES
+126,ブーバー,1,1.0,トカゲb,トカゲ,"['ThinkingBlock', 'TextBlock']",end_turn
+130,ギャラドス,2,2.0,ヘビb+b,ヘビ,"['ThinkingBlock', 'TextBlock']",end_turn
+131,ラプラス,1,,,,['ThinkingBlock'],FAILED_ALL_RETRIES
+133,イーブイ,0,,,,['ThinkingBlock'],FAILED_ALL_RETRIES
+137,ポリゴン,2,2.0,恐竜B+A,恐竜,"['ThinkingBlock', 'TextBlock']",end_turn
+145,サンダー,1,,,,"['ThinkingBlock', 'TextBlock']",FAILED_ALL_RETRIES
+150,ミュウツー,1,,,,['ThinkingBlock'],FAILED_ALL_RETRIES
